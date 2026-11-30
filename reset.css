@@ -21,8 +21,7 @@ Light CSS reset:
 }
 
 /* Basic layout */
-html,
-body {
+html {
     height: 100%;
 }
 
