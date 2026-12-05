@@ -218,7 +218,8 @@ main section p strong {
         0 0 60px -20px var(--ember-soft);
 }
 
-.post img {
+.post img,
+.post video {
     width: 100%;
     border: 1px solid rgb(0 0 0 / 45%);
     image-rendering: pixelated;
@@ -363,7 +364,8 @@ site-footer footer {
         border-radius: 0;
     }
 
-    .post img {
+    .post img,
+    .post video {
         border-inline: 0;
     }
 
