@@ -3,12 +3,32 @@
  * Night camp on the mammoth steppe: charcoal earth, firelight, cave-wall
  * ochre, and a thin pale dawn breaking over the horizon in the header.
  */
+/*
+ * Font: Literata by TypeTogether (SIL Open Font License),
+ * self-hosted in /fonts, latin subset.
+ */
+@font-face {
+    font-family: "Literata";
+    font-style: normal;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("fonts/literata-latin.woff2") format("woff2");
+}
+
+@font-face {
+    font-family: "Literata";
+    font-style: italic;
+    font-weight: 400 700;
+    font-display: swap;
+    src: url("fonts/literata-italic-latin.woff2") format("woff2");
+}
+
 :root {
     --bg: #15110e;          /* night earth */
     --bg-deep: #0e0b09;
     --fg: #ece1cb;          /* bone */
     --text: #cdbfa6;        /* body copy, warm parchment */
-    --muted: #8d7f6b;
+    --muted: #9a8c77;       /* >= 4.5:1 on bg, surface, surface-2 */
     --surface: #1f1914;     /* rock slab */
     --surface-2: #2a211a;
     --line: #3a2e24;
@@ -19,9 +39,8 @@
     --dawn-sky: #6d6a82;
     --night-sky: #1c1b2a;
 
-    --font-display: "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif;
-    --font-body: Georgia, "Iowan Old Style", "Times New Roman", serif;
-    --font-mono: ui-monospace, "SFMono-Regular", Consolas, monospace;
+    --font-display: "Literata", Georgia, serif;
+    --font-body: "Literata", Georgia, serif;
 
     color-scheme: dark;
 }
@@ -112,8 +131,7 @@ site-header h1 {
     font-family: var(--font-display);
     font-size: clamp(2.1rem, 6vw, 3.4rem);
     font-weight: 400;
-    font-variant: small-caps;
-    letter-spacing: 0.08em;
+    letter-spacing: 0.02em;
     line-height: 1;
 }
 
@@ -137,8 +155,8 @@ main.container {
 main > p {
     max-width: 46rem;
     color: var(--text);
-    font-size: 1.05rem;
-    line-height: 1.8;
+    font-size: 1.075rem;
+    line-height: 1.75;
 }
 
 main > p strong {
@@ -169,7 +187,6 @@ main > h2 {
     font-family: var(--font-display);
     font-size: clamp(1.9rem, 5vw, 2.9rem);
     font-weight: 400;
-    letter-spacing: 0.02em;
     /* A row of ochre dots, like markings on a cave wall. */
     background-repeat: no-repeat;
     background-image:
@@ -184,10 +201,8 @@ main > h2 {
     max-width: 46rem;
     margin-bottom: 0.65rem;
     color: var(--ember);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
 }
 
 main section {
@@ -197,7 +212,22 @@ main section {
 main section p {
     color: var(--text);
     font-size: 1.075rem;
-    line-height: 1.85;
+    line-height: 1.75;
+}
+
+main section ul {
+    padding-left: 1.4rem;
+    color: var(--text);
+    font-size: 1.075rem;
+    line-height: 1.75;
+}
+
+main section li + li {
+    margin-top: 0.4rem;
+}
+
+main section li::marker {
+    color: var(--ochre);
 }
 
 main section p strong {
@@ -228,7 +258,7 @@ main section p strong {
 .post figcaption {
     margin-top: 0.65rem;
     color: var(--muted);
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     font-style: italic;
     line-height: 1.5;
     text-align: center;
@@ -240,11 +270,12 @@ main > a {
     align-items: center;
     gap: 0.8rem;
     padding: 0.85rem 1.1rem;
-    border: 1px solid var(--ochre);
-    background: var(--ochre);
+    /* Deeper ochre than --ochre so the bone text keeps >= 4.5:1 contrast. */
+    border: 1px solid #8f441f;
+    background: #8f441f;
     color: var(--fg);
-    font-family: var(--font-mono);
-    font-size: 0.9rem;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
 }
 
 main > a::after {
@@ -253,7 +284,8 @@ main > a::after {
 }
 
 main > a:hover {
-    background: #a04e24;
+    border-color: #7d3b1b;
+    background: #7d3b1b;
 }
 
 /* ---------- Devlog index ---------- */
@@ -293,8 +325,9 @@ main > ul a {
     border: 1px solid transparent;
     border-radius: 3px;
     color: var(--fg);
-    font-family: var(--font-mono);
-    letter-spacing: 0.03em;
+    font-size: 1.05rem;
+    font-variant-numeric: lining-nums tabular-nums;
+    letter-spacing: 0.02em;
     transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 
@@ -331,9 +364,8 @@ site-footer footer {
     padding-block: 1.5rem 2rem;
     border-top: 1px solid var(--line);
     color: var(--muted);
-    font-family: var(--font-mono);
-    font-size: 0.75rem;
-    letter-spacing: 0.06em;
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -352,7 +384,9 @@ site-footer footer {
         padding-block: 2rem 3.25rem;
     }
 
-    main section p {
+    main > p,
+    main section p,
+    main section ul {
         font-size: 1rem;
     }
 
