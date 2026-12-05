@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <meta
+            name="description"
+            content="2026-12-05 | The Pale Dawn"
+        />
+        <meta name="author" content="m1cz" />
+
+        <title>2026-12-05 | The Pale Dawn</title>
+
+        <link rel="icon" href="/favicon.ico" />
+
+        <link rel="stylesheet" href="../reset.css" />
+        <link rel="stylesheet" href="../theme.css" />
+        <script src="../components/site-header.js" defer></script>
+        <script src="../components/site-footer.js" defer></script>
+    </head>
+
+    <body>
+        <site-header title="The Pale Dawn"></site-header>
+
+        <main class="container" role="main">
+            <h2><time datetime="2026-12-05">2026-12-05</time></h2>
+
+            <section class="post">
+                <p>
+                    <em>...all we need to do is make sure we keep talking.</em>
+                </p>
+
+                <figure>
+                    <video src="social-night.webm" autoplay loop muted playsinline></video>
+                    <figcaption>
+                        Some members of The Tribe talk about food and the campfire
+                    </figcaption>
+                </figure>
+
+                <p>
+                    I've gotten into the habit of opening the game and watching what happens.
+                    The magic of this kind of game is that I can just watch the simulation running,
+                    and check if the generated behaviors are desirable in the game or not. If not,
+                    I make changes until they are. I also watch my own emotions for awe, surprise,
+                    laughter, sadness, frustration, etc., and make changes based on that.
+                </p>
+
+                <p>
+                    When doing that, it was rather obvious that every hominid, while being part of a tribe,
+                    only did things for himself. So if Urak was hungry, he'd forage for food by himself.
+                    There was a mechanic that allowed a hominid to get food from another hominid, but it was
+                    essentially stealing food from someone, because there was no giving/taking, only taking.
+                </p>
+
+                <p>
+                    The lack of social behavior soon led to the group splitting into multiple groups,
+                    hominids walking by themselves until death, etc. The only thing that kind of held
+                    people together was the campfire. But only because they hated being in the dark.
+                </p>
+
+                <p>
+                    The solution to that was to start the implementation of one of the game's most important
+                    features: a Social system. It is still in a primitive version, but it already
+                    completely changed the game. Now, while doing any activities together (foraging,
+                    hunting, sitting at the campfire, etc.), hominids will talk to each other. They will
+                    either make small talk, or talk about things that are driving them ("We need a
+                    campfire!", "I love the campfire", "I'm hungry", etc).
+                </p>
+
+                <p>
+                    Currently, talking serves two purposes:
+                </p>
+                
+                <ul>
+                    <li>
+                        It strengthens the bond between the talkers (but unfortunately the bond doesn't
+                        do anything yet)
+                    </li>
+                    <li>
+                        It allows sharing memories ("I found a patch of carrots over there", "We built a
+                        campfire down there")
+                    </li>
+                </ul>
+
+                <p>
+                    There are clearly many more possibilities here. I'm probably going to implement a 
+                    "Proposal" system soon, where hominids will present ideas and try to influence others
+                    into doing things. This would, in theory, make hominids go hunt or forage together,
+                    or participate in building projects, like building a campfire, creating weapons, tools, etc.
+                    Ideally, this would also lead to some kind of hierarchy, where bonds, influence, and
+                    respect would be part of the decision-making equation. But that's for another time.
+                </p>
+
+                <p>
+                    There were some visual improvements. I have standardized the hominids' appearance
+                    (as naked hominids without arms), as a foundation for some kind of layering system for
+                    clothes and weapons. They now face the direction they are moving in. Their arms/hands
+                    will probably be something dynamic I'll add later. I also added some sparks/embers to
+                    the campfire and made it bigger. It still doesn't look very nice, but it's getting better.
+                </p>
+
+                <p>
+                    Another new feature is eye colors. There's now a palette of allowed eye colors. Each
+                    hominid gets a random eye color from that palette. I expect to someday have some
+                    kind of genetics/phenotypes system, but having eye colors now was a fun change.
+                </p>
+
+                <p>
+                    Less interesting changes: I reworked pathfinding and collisions (they're a lot better now!),
+                    improved terrain generation and wrote some basic biome code, and improved the terrain
+                    sprites by adding more variation to the grass, dirt, and sand tiles.
+                </p>
+
+                <p>
+                    See you next time!
+                </p>
+            </section>
+        </main>
+
+        <site-footer></site-footer>
+    </body>
+</html>
