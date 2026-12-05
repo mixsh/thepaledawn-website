@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Pale Dawn</title>
+    <link>https://thepaledawn.m1cz.com/</link>
+    <description>Devlog for The Pale Dawn, a prehistoric survival and management simulation about nomadic hominids in the Late Pleistocene.</description>
+    <language>en</language>
+    <atom:link href="https://thepaledawn.m1cz.com/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026-12-05</title>
+      <link>https://thepaledawn.m1cz.com/2026-12-05/</link>
+      <guid isPermaLink="true">https://thepaledawn.m1cz.com/2026-12-05/</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 GMT</pubDate>
+      <description>A first version of the social system: hominids now talk to each other, strengthening bonds and sharing memories. Also: eye colors, visual improvements, and better pathfinding and terrain.</description>
+    </item>
+    <item>
+      <title>2026-11-23</title>
+      <link>https://thepaledawn.m1cz.com/2026-11-23/</link>
+      <guid isPermaLink="true">https://thepaledawn.m1cz.com/2026-11-23/</guid>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
+      <description>Reworked hunting and combat, satiety, stamina and health, a day/night cycle with campfire lighting, the first crude sprites, perception and memory for creatures, and basic Lua modding.</description>
+    </item>
+    <item>
+      <title>2026-11-09</title>
+      <link>https://thepaledawn.m1cz.com/2026-11-09/</link>
+      <guid isPermaLink="true">https://thepaledawn.m1cz.com/2026-11-09/</guid>
+      <pubDate>Mon, 09 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How the Drive + Task architecture decides what hominids and animals do, and the emergent behaviors it produces.</description>
+    </item>
+    <item>
+      <title>2026-10-31</title>
+      <link>https://thepaledawn.m1cz.com/2026-10-31/</link>
+      <guid isPermaLink="true">https://thepaledawn.m1cz.com/2026-10-31/</guid>
+      <pubDate>Sat, 31 Oct 2026 00:00:00 GMT</pubDate>
+      <description>Introducing The Pale Dawn: a RimWorld-inspired game about nomadic hominids in the Late Pleistocene, and the first proof of concept.</description>
+    </item>
+  </channel>
+</rss>
